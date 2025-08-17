@@ -1,0 +1,511 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #081C29;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0A2636;
+  height: 70px;
+  position: fixed;
+  width: 100%;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-size: larger;
+  text-shadow: 0px 0px 5px cyan;
+}
+
+header a:hover {
+  text-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+  text-decoration: underline;
+}
+
+.logo {
+  font-size: 30px;
+  margin-left: 50px;
+
+}
+
+header nav a {
+  margin-right: 30px;
+}
+
+.home {
+  display: flex;
+  height: 100%;
+}
+
+.home-image {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  margin-left: 170px;
+  margin-top: 230px;
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan;
+}
+
+.home-image:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+.intro {
+  color: white;
+  margin-top: 230px;
+  margin-left: 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.intro h3 {
+  font-size: 30px;
+}
+
+.intro h1 {
+  font-size: 50px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+}
+
+.intro p {
+  margin-top: 20px;
+  font-size: 15px;
+  letter-spacing: 1px;
+
+}
+
+.intro span {
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+}
+
+.intro span:hover {
+  color: white;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+
+}
+
+.icons {
+  margin-top: 20px;
+}
+
+.icons a {
+  margin-right: 10px;
+
+}
+
+.icons a img {
+  color: cyan;
+
+  border-radius: 50%;
+}
+
+.icons a img:hover {
+  box-shadow: 0px 0px 5px cyan, 0px 0px 20px cyan, 0px 0px 40px cyan;
+}
+
+.about {
+  display: flex;
+  margin-top: 360px;
+  margin-bottom: 200px;
+}
+
+.about img {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan;
+  margin-right: 170px;
+}
+
+.about img:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+.about-content {
+  margin-right: 60px;
+  margin-left: 170px;
+  color: white;
+}
+
+.about-content h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.about-content h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.about-content span {
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+}
+
+.about-content span:hover {
+  color: white;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+
+}
+
+.heading {
+  font-size: 50px;
+  color: white;
+  text-align: center;
+  margin-bottom: 150px;
+  margin-top: 40px;
+
+}
+
+.heading span {
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+}
+
+.heading span:hover {
+  color: white;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+
+}
+
+.skills-content {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 150px;
+
+}
+
+.skills-content div {
+  display: flex;
+  flex-direction: column;
+  background-color: #112B3C;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 300px;
+  text-align: center;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 35px;
+  border: 1px solid white;
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan;
+}
+
+.skills-content div:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+.skills-content img {
+  margin-bottom: 15px;
+}
+
+.skills-content h1 {
+  margin-bottom: 10px;
+}
+
+.projects h1 {
+  font-size: 50px;
+  color: white;
+  text-align: center;
+}
+
+.projects h1 span {
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+}
+
+.projects h1 span:hover {
+  color: white;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+
+}
+
+.projects-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin-top: 90px;
+}
+
+.projects-content h3 {
+  height: 60px;
+  width: 600px;
+  text-align: center;
+  font-size: 30px;
+  padding-top: 10px;
+  margin-bottom: 20px;
+  background-color: #112B3C;
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 15px cyan, 0px 0px 25px cyan;
+}
+
+.projects-content h3:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+
+}
+
+.contact h1 {
+  font-size: 50px;
+  color: white;
+  text-align: center;
+  margin-top: 90px;
+}
+
+.contact h1 span {
+  color: cyan;
+  text-shadow: 0px 0px 5px white;
+}
+
+.contact h1 span:hover {
+  color: white;
+  text-shadow: 0px 0px 5px cyan, 0px 0px 25px cyan, 0px 0px 25px cyan;
+
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+  align-items: center;
+}
+
+.contact form input {
+  width: 350px;
+  height: 50px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.contact form input::placeholder {
+  color: white;
+}
+
+.contact form input:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+.contact form textarea {
+  width: 350px;
+  height: 120px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.contact form textarea::placeholder {
+  color: white;
+}
+
+.contact form textarea:hover {
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+.button {
+  width: 100px;
+  height: 40px;
+  background: linear-gradient(cyan, #112B3C);
+  border: none;
+  border-radius: 20px;
+  font-size: small;
+  margin-bottom: 40px;
+  box-shadow: 0px 0px 5px black, 0px 0px 15px cyan;
+}
+
+.button:hover {
+  background: transparent;
+  color: white;
+  box-shadow: 0px 0px 5px cyan,
+    0px 0px 20px cyan, 0px 0px 50px cyan, 0px 0px 65px cyan;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------- Responsive for Tablets -------------------- */
+@media (max-width: 1024px) {
+  .home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-image {
+    margin: 150px auto 20px;
+  }
+
+  .intro {
+    margin: 20px auto;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+    text-align: center;
+  }
+
+  .about-content {
+    margin: 20px;
+  }
+
+  .about img {
+    margin: 20px 0;
+  }
+
+  .skills-content {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .projects-content h3 {
+    width: 80%;
+  }
+}
+
+/* -------------------- Responsive for Mobiles -------------------- */
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  header nav {
+    margin-top: 10px;
+  }
+
+  header nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .home {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 120px;
+  }
+
+  .home-image {
+    margin: 30px auto;
+    width: 200px;
+    height: 200px;
+  }
+
+  .intro {
+    margin: 0 20px;
+    text-align: center;
+  }
+
+  .intro h1 {
+    font-size: 35px;
+  }
+
+  .intro h3 {
+    font-size: 24px;
+  }
+
+  .intro p {
+    font-size: 14px;
+  }
+
+  .about {
+    flex-direction: column;
+    align-items: center;
+    margin: 60px 0;
+    text-align: center;
+  }
+
+  .about img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-content {
+    margin: 20px;
+  }
+
+  .skills-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .skills-content div {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .projects-content h3 {
+    width: 90%;
+    font-size: 22px;
+  }
+
+  .contact form input,
+  .contact form textarea {
+    width: 90%;
+  }
+
+  .button {
+    width: 80%;
+  }
+}
